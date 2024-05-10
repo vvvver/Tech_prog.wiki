@@ -10,7 +10,8 @@
 
 ## Документация:
 ### Диаграмма классов сервер
-![сервер](https://github.com/vvvver/Tech_prog/assets/159827010/78ff155f-b07d-4caa-ba8d-2c7c492110c6)
+![photo_2024-05-10_13-58-10](https://github.com/vvvver/Tech_prog/assets/159827010/9774d4c6-b7b5-4635-8f7b-a54a5eb8480d)
+
 
 ### Диаграмма классов клиента
 ![клиент](https://github.com/vvvver/Tech_prog/assets/159827010/6ff44642-061e-4f16-9dbe-fb9feef5ff3e)
