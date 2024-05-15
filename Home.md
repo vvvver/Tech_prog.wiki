@@ -14,6 +14,8 @@
 
 
 ### Диаграмма классов клиента
+![диаграммаклиент](https://github.com/vvvver/Tech_prog/assets/159827010/a2db146f-74e8-4640-82a5-4f90d9da98c3)
+
 
 ### Usecase
 ![photo_2024-02-29_22-09-49](https://github.com/vvvver/Tech_prog/assets/159827010/e3b736c1-67c5-4d24-9356-15232304c5f0)
