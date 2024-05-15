@@ -10,10 +10,12 @@
 
 ## Документация:
 ### Диаграмма классов сервер
-![сервер](https://github.com/vvvver/Tech_prog/assets/159827010/78ff155f-b07d-4caa-ba8d-2c7c492110c6)
+![сервер1111](https://github.com/vvvver/Tech_prog/assets/159827010/ddd20961-3cb3-48bc-b7d6-92ec3fe301dd)
+
 
 ### Диаграмма классов клиента
-![клиент](https://github.com/vvvver/Tech_prog/assets/159827010/6ff44642-061e-4f16-9dbe-fb9feef5ff3e)
+![диаграммаклиент](https://github.com/vvvver/Tech_prog/assets/159827010/4b428980-80d9-455c-bdcf-7bc62b6c607c)
+
 
 ### Usecase
 ![photo_2024-02-29_22-09-49](https://github.com/vvvver/Tech_prog/assets/159827010/e3b736c1-67c5-4d24-9356-15232304c5f0)
