@@ -35,6 +35,10 @@
 
 ветка documents: документация, Виданова Вероника, Коваль Анна
 
+### Test_case Veronika Vidanova
+[тест_кейс_Виданова..xlsx](https://github.com/user-attachments/files/15967722/_._.xlsx)
+
+
 
 
 ## Ход работы:
